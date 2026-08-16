@@ -1,0 +1,39 @@
+{
+  "target_type": "binary",
+  "target_column": "binary_label",
+  "best_model": "Random Forest",
+  "results": [
+    {
+      "model": "Random Forest",
+      "train_time_seconds": 8.23,
+      "accuracy": 0.9992061917047033,
+      "precision": 0.999206279217284,
+      "recall": 0.9992061917047033,
+      "f1_score": 0.999206178518315
+    },
+    {
+      "model": "Decision Tree",
+      "train_time_seconds": 1.12,
+      "accuracy": 0.9979757888469935,
+      "precision": 0.9979758031694372,
+      "recall": 0.9979757888469935,
+      "f1_score": 0.9979757944285629
+    },
+    {
+      "model": "Support Vector Machine",
+      "train_time_seconds": 338.35,
+      "accuracy": 0.9923794403651518,
+      "precision": 0.9923793002862136,
+      "recall": 0.9923794403651518,
+      "f1_score": 0.9923793137758236
+    },
+    {
+      "model": "Logistic Regression",
+      "train_time_seconds": 1.87,
+      "accuracy": 0.9546735463385593,
+      "precision": 0.954748172626832,
+      "recall": 0.9546735463385593,
+      "f1_score": 0.9546440843577785
+    }
+  ]
+}

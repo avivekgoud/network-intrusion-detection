@@ -1,0 +1,39 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+
+# Dataset files (too large for GitHub, downloaded separately - see README)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Trained models are large binary artifacts; keep the folder but ignore contents
+# (remove the two lines below if you want to version-control your trained model)
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
+
+# Streamlit
+.streamlit/
